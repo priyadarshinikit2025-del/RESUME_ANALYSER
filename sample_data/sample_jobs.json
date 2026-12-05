@@ -1,0 +1,216 @@
+{
+  "sample_jobs": [
+    {
+      "id": "python_backend_intern",
+      "job_title": "Python Backend Developer Intern",
+      "description": "We are looking for a Python Backend Developer Intern to build REST APIs using Python, FastAPI, SQL, PostgreSQL, Git, and Docker. Preferred skills include AWS and CI/CD. Responsibilities include designing backend endpoints, writing unit tests, and collaborating with frontend engineers."
+    },
+    {
+      "id": "data_analyst_fresher",
+      "job_title": "Junior Data Analyst",
+      "description": "Seeking a Junior Data Analyst proficient in Python, SQL, Pandas, Excel, and Power BI. Preferred skills include Tableau and Statistics. Responsibilities include cleaning datasets, building dashboards, and presenting weekly business insights."
+    }
+  ],
+  "evaluation_cases": [
+    {
+      "case_id": "TC01",
+      "category": "Complete Resume",
+      "case_type": "matching",
+      "description": "Well-structured B.Tech IT resume matched against Python Backend Intern JD.",
+      "resume_text": "Aarav Kulkarni | aarav@example.edu | B.Tech IT | Technical Skills: Python, SQL, FastAPI, PostgreSQL, Git, Streamlit. Projects: Campus FAQ API using Python and FastAPI.",
+      "simulated_resume_json": {
+        "candidate_name": "Aarav Kulkarni",
+        "email": "aarav@example.edu",
+        "education": [{"degree": "B.Tech IT", "institution": null, "year": null}],
+        "technical_skills": ["Python", "SQL", "FastAPI", "PostgreSQL", "Git", "Streamlit"],
+        "soft_skills": [],
+        "projects": [{"title": "Campus FAQ API", "description": "Built FAQ API", "technologies": ["Python", "FastAPI"]}],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "Hiring Python Backend Intern with Python, FastAPI, PostgreSQL, Git, and Docker skills to build REST APIs.",
+      "simulated_job_json": {
+        "job_title": "Python Backend Intern",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["Python", "FastAPI", "PostgreSQL", "Git", "Docker"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Build REST APIs"]
+      },
+      "ground_truth_skills": ["Python", "FastAPI", "PostgreSQL", "Git", "SQL", "Streamlit"],
+      "expected_match_score": 80.0
+    },
+    {
+      "case_id": "TC02",
+      "category": "Missing Information",
+      "case_type": "matching",
+      "description": "Resume missing email, experience, and certifications (must use null/empty without inventing).",
+      "resume_text": "Riya Sen. Studying B.Tech Computer Science. Knows Python and SQL.",
+      "simulated_resume_json": {
+        "candidate_name": "Riya Sen",
+        "email": null,
+        "education": [{"degree": "B.Tech Computer Science", "institution": null, "year": null}],
+        "technical_skills": ["Python", "SQL"],
+        "soft_skills": [],
+        "projects": [],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "Junior Data Analyst needing Python, SQL, Pandas, and Excel to prepare reports.",
+      "simulated_job_json": {
+        "job_title": "Junior Data Analyst",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["Python", "SQL", "Pandas", "Excel"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Prepare reports"]
+      },
+      "ground_truth_skills": ["Python", "SQL"],
+      "expected_match_score": 50.0
+    },
+    {
+      "case_id": "TC03",
+      "category": "Different Technical Skills",
+      "case_type": "matching",
+      "description": "Frontend React/TypeScript candidate evaluated for a Frontend Developer role.",
+      "resume_text": "Kiran Patel | kiran@example.com | Skills: JavaScript, TypeScript, React, HTML, CSS, Git.",
+      "simulated_resume_json": {
+        "candidate_name": "Kiran Patel",
+        "email": "kiran@example.com",
+        "education": [],
+        "technical_skills": ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Git"],
+        "soft_skills": [],
+        "projects": [],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "Frontend Developer requiring JavaScript, TypeScript, React, CSS, and Next.js.",
+      "simulated_job_json": {
+        "job_title": "Frontend Developer",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["JavaScript", "TypeScript", "React", "CSS", "Next.js"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Build UI components"]
+      },
+      "ground_truth_skills": ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Git"],
+      "expected_match_score": 80.0
+    },
+    {
+      "case_id": "TC04",
+      "category": "Unrelated Resume",
+      "case_type": "matching",
+      "description": "Graphic design resume tested against Cloud DevOps job (should score 0%).",
+      "resume_text": "Meera Nair | Graphic Designer | Skills: Photoshop, Illustrator, Figma, Typography.",
+      "simulated_resume_json": {
+        "candidate_name": "Meera Nair",
+        "email": null,
+        "education": [],
+        "technical_skills": ["Photoshop", "Illustrator", "Figma", "Typography"],
+        "soft_skills": [],
+        "projects": [],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "DevOps Engineer requiring Linux, Docker, Kubernetes, Terraform, and AWS.",
+      "simulated_job_json": {
+        "job_title": "DevOps Engineer",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["Linux", "Docker", "Kubernetes", "Terraform", "AWS"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Manage cloud infrastructure"]
+      },
+      "ground_truth_skills": ["Photoshop", "Illustrator", "Figma", "Typography"],
+      "expected_match_score": 0.0
+    },
+    {
+      "case_id": "TC05",
+      "category": "Duplicate & Equivalent Skills",
+      "case_type": "matching",
+      "description": "Resume uses aliases (Python 3, py, ReactJS, Postgres) that must normalize cleanly.",
+      "resume_text": "Vikram Joshi | Skills: Python 3, py, ReactJS, Postgres, Git.",
+      "simulated_resume_json": {
+        "candidate_name": "Vikram Joshi",
+        "email": null,
+        "education": [],
+        "technical_skills": ["Python 3", "py", "ReactJS", "Postgres", "Git"],
+        "soft_skills": [],
+        "projects": [],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "Full Stack Engineer requiring Python, React, PostgreSQL, and Docker.",
+      "simulated_job_json": {
+        "job_title": "Full Stack Engineer",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["Python", "React", "PostgreSQL", "Docker"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Develop web applications"]
+      },
+      "ground_truth_skills": ["Python", "React", "PostgreSQL", "Git"],
+      "expected_match_score": 75.0
+    },
+    {
+      "case_id": "TC06",
+      "category": "Long Document",
+      "case_type": "matching",
+      "description": "Long multi-section resume processed cleanly within safe character limits.",
+      "resume_text": "Siddharth Rao | B.Tech IT | Skills: Python, Java, SQL, Docker, Kubernetes, AWS. Experience: Built microservices and automated CI/CD pipelines across multiple semesters.",
+      "simulated_resume_json": {
+        "candidate_name": "Siddharth Rao",
+        "email": null,
+        "education": [{"degree": "B.Tech IT", "institution": null, "year": null}],
+        "technical_skills": ["Python", "Java", "SQL", "Docker", "Kubernetes", "AWS"],
+        "soft_skills": [],
+        "projects": [],
+        "work_experience": [],
+        "certifications": []
+      },
+      "job_description": "Cloud Engineer requiring Python, Docker, Kubernetes, and AWS.",
+      "simulated_job_json": {
+        "job_title": "Cloud Engineer",
+        "is_valid_job_description": true,
+        "required_technical_skills": ["Python", "Docker", "Kubernetes", "AWS"],
+        "preferred_skills": [],
+        "job_responsibilities": ["Deploy containerized services"]
+      },
+      "ground_truth_skills": ["Python", "Java", "SQL", "Docker", "Kubernetes", "AWS"],
+      "expected_match_score": 100.0,
+      "repeat_text_multiplier": 60
+    },
+    {
+      "case_id": "TC07",
+      "category": "Empty Input",
+      "case_type": "error_empty_input",
+      "description": "Empty resume and empty job description must raise friendly validation errors.",
+      "resume_text": "   ",
+      "job_description": ""
+    },
+    {
+      "case_id": "TC08",
+      "category": "Invalid File",
+      "case_type": "error_invalid_file",
+      "description": "Unsupported .txt upload and corrupted PDF bytes must raise ResumeParsingError.",
+      "filename": "notes.txt",
+      "file_bytes_ascii": "Just plain text",
+      "corrupted_pdf_bytes_ascii": "%PDF-1.4\ncorrupted-stream"
+    },
+    {
+      "case_id": "TC09",
+      "category": "Incorrect Job Description",
+      "case_type": "error_invalid_jd",
+      "description": "Irrelevant text (e.g. cooking recipe) flagged by validator as invalid JD.",
+      "job_description": "Boil two cups of water, add tea leaves and sugar, simmer for five minutes and serve hot.",
+      "simulated_job_json": {
+        "job_title": null,
+        "is_valid_job_description": false,
+        "required_technical_skills": [],
+        "preferred_skills": [],
+        "job_responsibilities": []
+      }
+    },
+    {
+      "case_id": "TC10",
+      "category": "API Failure Response",
+      "case_type": "error_api_failure",
+      "description": "Invalid API key, malformed AI JSON, and rate limit errors must fail safely without leaking secrets."
+    }
+  ]
+}

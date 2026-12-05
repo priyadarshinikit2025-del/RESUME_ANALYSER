@@ -1,0 +1,31 @@
+Aarav Kulkarni
+Email: aarav.kulkarni@example.edu
+Phone: +91-9876543210
+Location: Bengaluru, India
+
+EDUCATION
+B.Tech in Information Technology — National Institute of Technology Demo (2023 - 2027)
+Relevant Coursework: Data Structures, Database Management Systems, Operating Systems, Web Technologies
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, HTML, CSS
+Frameworks & Libraries: Streamlit, FastAPI, Pandas, Scikit-learn, Plotly
+Tools & Databases: Git, GitHub, PostgreSQL, Docker
+
+SOFT SKILLS
+Problem Solving, Team Collaboration, Technical Documentation, Time Management
+
+PROJECTS
+1. Student Attendance & Marks Tracker
+   Built a web dashboard using Python, Streamlit, and PostgreSQL to record attendance and export CSV reports.
+2. Campus FAQ Assistant
+   Developed a REST API backend with FastAPI and Python to answer common student timetable questions.
+
+INTERNSHIP EXPERIENCE
+Software Engineering Intern — TechSpark Labs (May 2025 - July 2025)
+- Built data-cleaning scripts in Python and Pandas for internal analytics.
+- Collaborated with 3 developers using Git and GitHub pull requests.
+
+CERTIFICATIONS
+- Python for Data Science (NPTEL, 2025)
+- Git & Version Control Essentials (Coursera, 2024)
